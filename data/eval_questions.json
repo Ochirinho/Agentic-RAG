@@ -1,0 +1,42 @@
+[
+  {
+    "q": "Объясни мне про дополнительную валидацию?",
+    "expected_source": "tutorial_query-params-str-validations.md"
+  },
+  {
+    "q": "Что такое контейнер в Docker?",
+    "expected_source": "deployment_docker.md"
+  },
+  {
+    "q": "Типы и валидации",
+    "expected_source": "advanced_settings.md"
+  },
+  {
+    "q": "FastAPI в контейнерах?",
+    "expected_source": "deployment_docker.md"
+  },
+  {
+    "q": "Что такое SQL (реляционная) база данных?",
+    "expected_source": "tutorial_sql-database.md"
+  },
+  {
+    "q": "Введение в типы данных",
+    "expected_source": "python-types.md"
+  },
+  {
+    "q": "Конкурентность и async / await",
+    "expected_source": "async.md"
+  },
+  {
+    "q": "Ключевой спонсор",
+    "expected_source": "index.md"
+  },
+  {
+    "q": "Зависимости в yield",
+    "expected_source": "tutorial_dependencies_dependencies-with-yield.md"
+  },
+  {
+    "q": "Что такое APIRouter?",
+    "expected_source": "tutorial_bigger-applications.md"
+  }
+]
