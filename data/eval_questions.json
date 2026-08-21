@@ -1,42 +1,42 @@
 [
   {
-    "q": "Объясни мне про дополнительную валидацию?",
+    "q": "Как ограничить максимальную длину строки, приходящей в URL?",
     "expected_source": "tutorial_query-params-str-validations.md"
   },
   {
-    "q": "Что такое контейнер в Docker?",
-    "expected_source": "deployment_docker.md"
+    "q": "Как скрыть пароль из данных, которые уходят клиенту?",
+    "expected_source": "tutorial_response-model.md"
   },
   {
-    "q": "Типы и валидации",
-    "expected_source": "advanced_settings.md"
-  },
-  {
-    "q": "FastAPI в контейнерах?",
-    "expected_source": "deployment_docker.md"
-  },
-  {
-    "q": "Что такое SQL (реляционная) база данных?",
-    "expected_source": "tutorial_sql-database.md"
-  },
-  {
-    "q": "Введение в типы данных",
-    "expected_source": "python-types.md"
-  },
-  {
-    "q": "Конкурентность и async / await",
-    "expected_source": "async.md"
-  },
-  {
-    "q": "Ключевой спонсор",
-    "expected_source": "index.md"
-  },
-  {
-    "q": "Зависимости в yield",
+    "q": "Как закрыть соединение с БД после того, как обработчик отработал?",
     "expected_source": "tutorial_dependencies_dependencies-with-yield.md"
   },
   {
-    "q": "Что такое APIRouter?",
+    "q": "Чем блокирующая функция отличается от неблокирующей и когда что писать?",
+    "expected_source": "async.md"
+  },
+  {
+    "q": "Как разложить проект по нескольким модулям вместо одного файла?",
     "expected_source": "tutorial_bigger-applications.md"
+  },
+  {
+    "q": "Как выдавать пользователю токен со сроком действия?",
+    "expected_source": "tutorial_security_oauth2-jwt.md"
+  },
+  {
+    "q": "Как ограничить доступ к части эндпоинтов по правам?",
+    "expected_source": "advanced_security_oauth2-scopes.md"
+  },
+  {
+    "q": "Приложение работает за nginx, ссылки в схеме получаются неверные — что делать?",
+    "expected_source": "advanced_behind-a-proxy.md"
+  },
+  {
+    "q": "Как хранить ключи и настройки вне исходного кода?",
+    "expected_source": "advanced_settings.md"
+  },
+  {
+    "q": "Сколько рабочих процессов запускать в контейнере?",
+    "expected_source": "deployment_docker.md"
   }
 ]
