@@ -13,8 +13,8 @@ class Settings(BaseSettings):
 
     top_k: int = 5
 
-    llm_provider: str = "openai"
-    llm_model: str = "gpt-4o-mini"
+    llm_provider: str = "ollama"
+    llm_model: str = "qwen2.5:3b"
     openai_api_key: str = ""
     anthropic_api_key: str = ""
     tavily_api_key: str = ""
