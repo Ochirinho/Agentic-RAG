@@ -39,4 +39,4 @@ def calculator(expression: str) -> str:
     except Exception as e:
         return f"Ошибка вычисления: {e}"
 
-TOOLS = [retrieve_docs, web_search, calculator]
+TOOLS = [retrieve_docs, calculator]
