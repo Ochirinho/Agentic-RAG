@@ -14,7 +14,7 @@ class Settings(BaseSettings):
     top_k: int = 5
 
     llm_provider: str = "groq"
-    llm_model: str = "openai/gpt-oss-120b"
+    llm_model: str = "openai/gpt-oss-20b"
     openai_api_key: str = ""
     anthropic_api_key: str = ""
     tavily_api_key: str = ""
