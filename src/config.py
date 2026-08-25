@@ -13,14 +13,15 @@ class Settings(BaseSettings):
 
     top_k: int = 5
 
-    llm_provider: str = "ollama"
-    llm_model: str = "qwen2.5:3b"
+    llm_provider: str = "groq"
+    llm_model: str = "openai/gpt-oss-120b"
     openai_api_key: str = ""
     anthropic_api_key: str = ""
     tavily_api_key: str = ""
+    groq_api_key: str = ""
 
     offtopic_threshold: float = 0.30
-    recursion_limit: int = 8
+    recursion_limit: int = 12
 
 
 settings = Settings()
