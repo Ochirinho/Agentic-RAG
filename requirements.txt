@@ -19,5 +19,5 @@ transformers==4.48.0
 peft==0.14.0
 trl==0.13.0
 datasets==3.2.0
-bitsandbytes==0.45.0            # для QLoRA (4-bit); на CPU/Mac можно опустить
+bitsandbytes==0.45.0            
 accelerate==1.2.1
