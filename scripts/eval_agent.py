@@ -4,8 +4,7 @@ import time
 
 from src.agent.graph import run_agent
 
-CITE = re.compile(r"[\[【]источник:\s*([^\]】#]+)")
-
+CITE = re.compile(r"[Ии]сточник[:\s\*]*[`\*\s]*([\w\-\.]+\.md)")
 
 def main():
     qs = json.load(open("data/eval_questions.json", encoding="utf-8"))
@@ -15,7 +14,6 @@ def main():
     for i, item in enumerate(qs, 1):
         if i > 1:
             time.sleep(20)
-
         t0 = time.time()
         try:
             answer = run_agent(item["q"])
@@ -24,8 +22,10 @@ def main():
         dt = time.time() - t0
 
         sources = {s.strip() for s in CITE.findall(answer)}
-        cited += bool(sources)
-        correct_src += item["expected_source"] in sources
+        has_cite = bool(sources)
+        right = item["expected_source"] in sources
+        cited += has_cite
+        correct_src += right
 
         print(f"\n{'='*70}")
         print(f"[{i}/{len(qs)}] {item['q']}")
