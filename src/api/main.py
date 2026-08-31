@@ -72,9 +72,13 @@ def chat(req: ChatRequest):
         logger.warning("recursion limit hit: %s", q[:80])
         raise HTTPException(503, "Не удалось найти ответ за отведённое число шагов")
     except Exception as e:
-        if "rate_limit" in str(e).lower():
+        msg = str(e).lower()
+        if "rate_limit" in msg:
             logger.warning("provider rate limit: %s", q[:80])
             raise HTTPException(429, "Превышен лимит запросов к модели, попробуйте позже")
+        if "403" in msg or "permission" in msg or "access denied" in msg:
+            logger.warning("provider unreachable: %s", q[:80])
+            raise HTTPException(502, "Провайдер модели недоступен")
         logger.exception("agent failed")
         raise HTTPException(500, "Внутренняя ошибка агента")
 
